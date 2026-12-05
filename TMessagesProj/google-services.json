@@ -1,36 +1,26 @@
 {
   "project_info": {
-    "project_number": "454087305870",
-    "project_id": "nekogram-2753b",
-    "storage_bucket": "nekogram-2753b.appspot.com"
+    "project_number": "705024329680",
+    "project_id": "nagramlab",
+    "storage_bucket": "nagramlab.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:454087305870:android:5c8d8e9f3a9a0e37eb37df",
+        "mobilesdk_app_id": "1:705024329680:android:434c58ea3aa07bb90d5bd5",
         "android_client_info": {
           "package_name": "io.github.rrobinlinn.nagramlab"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "454087305870-i68bog5e0h2uq2553friqpl7ullqnuuo.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCPNxXY201baapXdQZCpdhLYVJ8LYN1bK8"
+          "current_key": "AIzaSyBYl7nl5rIuiSNq0ITcyfvzElPSQ-Ttkjg"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "454087305870-i68bog5e0h2uq2553friqpl7ullqnuuo.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }
